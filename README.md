@@ -2,6 +2,37 @@
 
 Full-stack assignment implementation for a scalable REST API with authentication, role-based access, task CRUD, API docs, and React frontend integration.
 
+## Assignment Task Description
+Build a scalable REST API with authentication and role-based access, and a basic frontend UI to test all APIs.
+
+### Core Backend Tasks
+- User registration and login with password hashing and JWT
+- Role-based access control (`user` and `admin`)
+- CRUD APIs for a secondary entity (`tasks`)
+- API versioning, input validation, and error handling
+- API documentation using Swagger/Postman
+- Database schema using MongoDB
+
+### Core Frontend Tasks
+- Build a simple React UI to:
+  - Register and log in users
+  - Access a protected dashboard using JWT
+  - Perform task CRUD operations
+  - Show success/error messages from API responses
+
+### Security and Scalability Goals
+- Secure JWT handling
+- Input sanitization and validation
+- Scalable, modular project structure
+- Optional deployment-readiness additions (Docker, caching readiness)
+
+### Deliverables
+- GitHub-hosted backend project with setup docs
+- Working auth and task CRUD APIs
+- Frontend integrated with backend APIs
+- Swagger and Postman API documentation
+- Short scalability note
+
 ## Project Structure
 - `backend/` Express + MongoDB API
 - `frontend/` React (Vite) client
